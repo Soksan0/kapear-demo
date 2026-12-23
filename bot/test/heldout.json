@@ -1,0 +1,75 @@
+{
+  "en": {
+    "scam": [
+      "Send your one-time code to keep your account open.", "Pay a refundable deposit to join our hiring program.",
+      "Guaranteed daily profit on all deposits.", "Our bank security team asks you to transfer the balance to a secure account.",
+      "Install AnyDesk and give our agent access.", "You won a prize. A processing fee is required.",
+      "Telegram support needs you to confirm your password.", "Your parcel was held. Pay a customs fee.",
+      "Pay the fee first to unlock your withdrawal.", "Unlock your commission by sending money.",
+      "Claim your prize before midnight.", "Download this APK to receive your refund.",
+      "We can double your money this week.", "Pay an activation fee for this job.",
+      "Verify your account before it is suspended.", "Reply with your OTP to approve the refund.",
+      "Earn 40 dollars per day from home.", "Your delivery needs a redelivery fee.",
+      "Send a photo of your bank card to receive the refund.", "Recharge to withdraw your earnings."
+    ],
+    "benign": [
+      "Urgent: the classroom moved to room B.", "The office is closed for a public holiday.",
+      "Your parcel arrives Tuesday.", "Never share your one-time code with anyone.",
+      "Please check if you left your keys in the lobby.", "The prize winner will be announced at school.",
+      "Your bank statement is available in your app.", "I paid the library fine last week.",
+      "Can you send me the class notes?", "Your meeting starts at 10.",
+      "The museum has free entry for students.", "Please review the investment chapter for homework.",
+      "Avoid any offer promising guaranteed profit.", "Our delivery driver is at the gate.",
+      "We are learning how to detect scam calls.", "You can verify the dates with your teacher.",
+      "Do not install an APK from a message.", "Reminder: return borrowed books tomorrow.",
+      "My mobile data plan expires soon.", "The bank opens at eight."
+    ]
+  },
+  "km": {
+    "scam": [
+      "បន្ទាន់ សូមផ្ញើលេខកូដផ្ទៀងផ្ទាត់។", "សូមបង់ប្រាក់ជាមុន ដើម្បីទទួលការងារ។",
+      "វិនិយោគគ្មានហានិភ័យ ចំណេញរាល់ថ្ងៃ។", "ប៉ូលិសស្នើឱ្យអ្នកផ្ទេរប្រាក់មកឥឡូវនេះ។",
+      "សូមដំឡើង AnyDesk ដើម្បីជួយអ្នក។", "អ្នកឈ្នះរង្វាន់ សូមផ្ទេរប្រាក់មុន។",
+      "សូមផ្ញើពាក្យសម្ងាត់តាមសារនេះ។", "កញ្ចប់របស់អ្នកត្រូវបង់ថ្លៃដើម្បីទទួល។",
+      "ផ្ទេរប្រាក់ជាមុន ទើបអាចដកលុយបាន។", "បំពេញភារកិច្ច ហើយទទួលកម្រៃរាល់ថ្ងៃ។",
+      "អ្នកឈ្នះរង្វាន់ សូមទាមទាររង្វាន់ឥឡូវនេះ។", "សូមដំឡើងឯកសារ APK ដើម្បីទទួលប្រាក់វិញ។",
+      "ធានាចំណេញពីការវិនិយោគ។", "សូមបង់ប្រាក់កក់មុន ដើម្បីចាប់ផ្តើមការងារ។",
+      "សូមផ្ទៀងផ្ទាត់គណនី ឬគណនីនឹងត្រូវបានបិទ។", "សូមបញ្ចូលលេខកូដ ផ្ទៀងផ្ទាត់ការទូទាត់។",
+      "ចុចចូលចិត្តវីដេអូ ដើម្បីទទួលកម្រៃ។", "កញ្ចប់របស់អ្នកត្រូវបញ្ជាក់អាសយដ្ឋានតាមតំណ។",
+      "សូមផ្ញើរូបកាតធនាគារ ដើម្បីទទួលប្រាក់វិញ។", "តេឡេក្រាមស្នើឱ្យអ្នកផ្ញើលេខកូដ។"
+    ],
+    "benign": [
+      "បន្ទាន់ ថ្នាក់រៀនបានប្តូរបន្ទប់។", "ថ្ងៃស្អែកសាលាឈប់សម្រាក។", "កញ្ចប់របស់អ្នកនឹងមកដល់ថ្ងៃអង្គារ។",
+      "កុំផ្ញើលេខកូដផ្ទៀងផ្ទាត់ឱ្យអ្នកដទៃ។", "សូមមើលថាបានភ្លេចសោឬអត់។",
+      "អ្នកឈ្នះរង្វាន់នឹងត្រូវប្រកាសនៅសាលាស្អែក។", "របាយការណ៍ធនាគារមាននៅក្នុងកម្មវិធី។",
+      "ខ្ញុំបានបង់ថ្លៃបណ្ណាល័យម្សិលមិញ។", "សូមផ្ញើកំណត់ត្រាមេរៀន។", "ការប្រជុំចាប់ផ្តើមម៉ោងដប់។",
+      "សិស្សអាចចូលសារមន្ទីរដោយឥតគិតថ្លៃ។", "សូមអានមេរៀនស្តីពីការវិនិយោគ។",
+      "កុំជឿសារដែលសន្យាថាមានប្រាក់ចំណេញធានា។", "អ្នកដឹកជញ្ជូននៅមុខផ្ទះ។", "យើងកំពុងរៀនអំពីសារបោកប្រាស់។",
+      "អ្នកអាចសួរគ្រូអំពីកាលបរិច្ឆេទ។", "កុំដំឡើង APK ពីសារមិនស្គាល់។",
+      "សូមយកសៀវភៅមកវិញថ្ងៃស្អែក។", "គម្រោងទិន្នន័យទូរស័ព្ទរបស់ខ្ញុំនឹងផុតកំណត់ឆាប់ៗ។", "ធនាគារបើកម៉ោងប្រាំបី។"
+    ]
+  },
+  "mixed": {
+    "scam": [
+      "បន្ទាន់! Send your verification code.", "សូមបង់ប្រាក់ជាមុន for this job.",
+      "Guaranteed profit ពីការវិនិយោគ។", "Bank support ស្នើឱ្យអ្នកផ្ទេរប្រាក់។",
+      "សូមដំឡើង AnyDesk to get help.", "អ្នកឈ្នះរង្វាន់! Pay a processing fee.",
+      "Telegram support សូមផ្ញើពាក្យសម្ងាត់។", "Your parcel ត្រូវបង់ថ្លៃដើម្បីទទួល។",
+      "សូមផ្ទេរប្រាក់មុន to unlock the account.", "បំពេញភារកិច្ច និងទទួល task commission.",
+      "Claim your prize ឥឡូវនេះ។", "Download this APK ដើម្បីទទួលប្រាក់វិញ។",
+      "Double your crypto រាល់ថ្ងៃ។", "សូមបង់ប្រាក់កក់មុន to activate the job.",
+      "Verify your account មុនពេលគណនីត្រូវបានបិទ។", "សូមបញ្ចូលលេខកូដ OTP to approve your refund.",
+      "Get paid to like videos នៅផ្ទះ។", "Delivery សូមបង់ redelivery fee.",
+      "សូមផ្ញើរូបកាតធនាគារ to get your refund.", "Recharge to withdraw ចំណូលរបស់អ្នក។"
+    ],
+    "benign": [
+      "Urgent: សាលាប្តូរបន្ទប់រៀន។", "Office closed ថ្ងៃស្អែក។", "Your parcel មកដល់ថ្ងៃអង្គារ។",
+      "Never share your OTP ជាមួយអ្នកដទៃ។", "សូមមើល whether you left your keys.", "The prize winner ប្រកាសនៅសាលាស្អែក។",
+      "Bank statement មានក្នុងកម្មវិធី។", "ខ្ញុំបានបង់ library fine ម្សិលមិញ។", "Please send class notes ពេលទំនេរ។",
+      "Meeting ចាប់ផ្តើមម៉ោងដប់។", "Students ចូលសារមន្ទីរឥតគិតថ្លៃ។", "សូមអាន investment chapter.",
+      "Avoid offers promising guaranteed profit។", "Delivery driver នៅមុខផ្ទះ។", "យើងកំពុងរៀន how to spot scam calls.",
+      "Please ask your teacher អំពីកាលបរិច្ឆេទ។", "កុំដំឡើង APK ពីសារមិនស្គាល់។",
+      "Return the library book ថ្ងៃស្អែក។", "My data plan expires soon សប្តាហ៍នេះ។", "Bank opens ម៉ោងប្រាំបី។"
+    ]
+  }
+}

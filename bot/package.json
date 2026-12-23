@@ -1,0 +1,21 @@
+{
+  "name": "kapear-ai",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --test",
+    "import:feed": "node src/import-feed.mjs",
+    "start": "node src/server.mjs",
+    "build": "node src/build-static.mjs",
+    "bot": "node src/telegram.mjs",
+    "setup:secrets": "node src/setup-secrets.mjs",
+    "evidence": "node src/evidence.mjs"
+  },
+  "dependencies": {
+    "tldts": "7.5.5"
+  }
+}
