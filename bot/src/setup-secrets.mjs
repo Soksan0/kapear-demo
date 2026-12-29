@@ -63,7 +63,7 @@ try {
   writeFileSync(temp, values.join('\n') + '\n', { mode:0o600, flag:'wx' });
   renameSync(temp,secretsPath);
   chmodSync(secretsPath,0o600);
-  console.log('Saved in the ignored local secrets file. Reply to Codex when ready.');
+  console.log('Saved in the ignored local secrets file. You can start the bot now.');
   if (only === 'GEMINI_API_KEY') console.log(values.some(value => value.startsWith('GEMINI_API_KEY='))
     ? 'Gemini key is present.' : 'Gemini was skipped. No Gemini key was saved.');
 } catch (error) {
